@@ -1,0 +1,11 @@
+{
+  "files": {
+    "engine.js": "60d0a0b4e0bf7900fc1ad55e86e587d330c68c198ec0114e0ead526386b96b7f",
+    "draco/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "draco/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "draco/draco-LICENSE.txt": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "draco/meshoptimizer-LICENSE.txt": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26",
+    "LICENSE-pgz.txt": "a416a48205d683badc2aca0d1427a7d264537f0bc9da21590070db6f8e4fa1de",
+    "LICENSE-dribble.txt": "e0b1b0763397a21bf948adf9fa29b19206948b5d1241aafffb7c745d25a5d3ab"
+  }
+}
